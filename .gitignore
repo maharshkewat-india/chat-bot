@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# TensorFlow/Keras files
+*.h5
+
+# Data and model files
+*.pkl
+
+# VS Code
+.vscode/
