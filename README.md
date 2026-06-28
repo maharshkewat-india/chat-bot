@@ -1,22 +1,22 @@
 # Chat Bot
 
-This repository contains a simple chatbot implementation using TensorFlow/Keras and a Tkinter GUI.
+This repository contains a simple chatbot implementation using a bag-of-words model, `scikit-learn`, and a Tkinter GUI.
 
 ## Files
 
-- `Train_chatbot.py` - train the chatbot model from `intents.json` and save model files.
-- `Gui_Chatbot.py` - run the chatbot GUI and interact with the trained model.
-- `intents.json` - intent definitions and responses.
-- `Chatbot_model.h5` - trained Keras model (if available).
-- `Words.pkl` / `words.pkl` - saved vocabulary.
-- `Classes.pkl` / `classes.pkl` - saved intent classes.
+- `Train_chatbot.py` - trains the chatbot model from `intents.json` and saves the trained model.
+- `Gui_Chatbot.py` - runs the chatbot GUI and interacts with the trained model.
+- `Intents.json` - intent definitions and responses.
+- `Chatbot_model.pkl` - trained scikit-learn model file generated after training.
+- `words.pkl` / `Words.pkl` - saved vocabulary.
+- `classes.pkl` / `Classes.pkl` - saved intent classes.
 
 ## Setup
 
 1. Install dependencies:
 
 ```bash
-pip install tensorflow nltk
+pip install scikit-learn
 ```
 
 2. Run training:
